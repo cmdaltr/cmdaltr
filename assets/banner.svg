@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 200" width="900" height="200" role="img" aria-label="Ben Smith, @cmdaltr: threat hunting, DFIR and detection engineering">
+  <style>
+    .t { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .name { font-size: 38px; font-weight: 700; fill: #e6edf3; }
+    .handle { font-size: 38px; font-weight: 700; fill: #2dd4bf; }
+    .tag { font-size: 17px; fill: #8b9bb0; }
+    .prompt { font-size: 17px; fill: #2dd4bf; }
+    .cell { fill: #16304d; }
+    .hot { fill: #2dd4bf; opacity: .12; animation: glow 9s ease-in-out infinite; }
+    .amber { fill: #f59e0b; }
+    .cursor { fill: #2dd4bf; animation: blink 1.1s steps(1) infinite; }
+    @keyframes glow { 0%, 100% { opacity: .12; } 40%, 60% { opacity: .9; } }
+    @keyframes blink { 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .hot { animation: none; opacity: .7; }
+      .cursor { animation: none; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1422"/>
+      <stop offset="1" stop-color="#0f2236"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="200" rx="18" fill="url(#bg)"/>
+
+  <!-- An ATT&CK-style heatmap: techniques lighting up in turn -->
+  <g transform="translate(610 34)">
+    <g class="cell">
+      <rect x="0" y="0" width="34" height="22" rx="4"/><rect x="40" y="0" width="34" height="22" rx="4"/><rect x="80" y="0" width="34" height="22" rx="4"/><rect x="120" y="0" width="34" height="22" rx="4"/><rect x="160" y="0" width="34" height="22" rx="4"/><rect x="200" y="0" width="34" height="22" rx="4"/>
+      <rect x="0" y="28" width="34" height="22" rx="4"/><rect x="40" y="28" width="34" height="22" rx="4"/><rect x="80" y="28" width="34" height="22" rx="4"/><rect x="120" y="28" width="34" height="22" rx="4"/><rect x="160" y="28" width="34" height="22" rx="4"/><rect x="200" y="28" width="34" height="22" rx="4"/>
+      <rect x="0" y="56" width="34" height="22" rx="4"/><rect x="40" y="56" width="34" height="22" rx="4"/><rect x="80" y="56" width="34" height="22" rx="4"/><rect x="120" y="56" width="34" height="22" rx="4"/><rect x="160" y="56" width="34" height="22" rx="4"/><rect x="200" y="56" width="34" height="22" rx="4"/>
+      <rect x="0" y="84" width="34" height="22" rx="4"/><rect x="40" y="84" width="34" height="22" rx="4"/><rect x="80" y="84" width="34" height="22" rx="4"/><rect x="120" y="84" width="34" height="22" rx="4"/><rect x="160" y="84" width="34" height="22" rx="4"/><rect x="200" y="84" width="34" height="22" rx="4"/>
+      <rect x="0" y="112" width="34" height="22" rx="4"/><rect x="40" y="112" width="34" height="22" rx="4"/><rect x="80" y="112" width="34" height="22" rx="4"/><rect x="120" y="112" width="34" height="22" rx="4"/><rect x="160" y="112" width="34" height="22" rx="4"/><rect x="200" y="112" width="34" height="22" rx="4"/>
+    </g>
+    <rect class="hot" x="40" y="0" width="34" height="22" rx="4" style="animation-delay:0s"/>
+    <rect class="hot" x="160" y="28" width="34" height="22" rx="4" style="animation-delay:1.3s"/>
+    <rect class="hot" x="0" y="56" width="34" height="22" rx="4" style="animation-delay:2.6s"/>
+    <rect class="hot" x="120" y="84" width="34" height="22" rx="4" style="animation-delay:3.9s"/>
+    <rect class="hot" x="200" y="112" width="34" height="22" rx="4" style="animation-delay:5.2s"/>
+    <rect class="hot" x="80" y="112" width="34" height="22" rx="4" style="animation-delay:6.5s"/>
+    <rect class="hot" x="200" y="0" width="34" height="22" rx="4" style="animation-delay:7.8s"/>
+    <rect class="amber" x="80" y="56" width="34" height="22" rx="4"/>
+  </g>
+
+  <text class="t" x="44" y="86"><tspan class="name">Ben Smith</tspan><tspan class="handle" dx="14">@cmdaltr</tspan></text>
+  <text class="t tag" x="44" y="122">Threat hunting · DFIR · Detection engineering</text>
+  <!-- The cursor is part of the line, so it sits after the text whatever monospace font renders it -->
+  <text class="t prompt" x="44" y="156">$ hunt --from attack --to detections<tspan class="cursor"> ▍</tspan></text>
+</svg>
