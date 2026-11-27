@@ -33,8 +33,24 @@
 
 <br>
 
+### 🛠️ Projects
+| Project | What it does |
+|---|---|
+| [Rowanholt](https://github.com/cmdaltr/rowanholt) | DFIR platform: remote acquisition (Custodian), automated analysis (Ledger), case management and Smith, an AI analyst that cites the rows it reads |
+| [Shikari](https://github.com/cmdaltr/shikari) | Detection engineering from MITRE ATT&CK: give it a threat group, CVE or threat report and it writes, validates and correlates Google SecOps, Defender XDR KQL, Splunk SPL and Elastic queries |
+| [MITRESaw](https://github.com/cmdaltr/MITRESaw) | ATT&CK STIX traversal: procedures and indicators for every group, through direct, software and campaign attribution |
+| [Ostraka](https://github.com/cmdaltr/ostraka) | Incident management for teams: the people, the work, the decisions and the assessments |
+| [samarkand](https://github.com/cmdaltr/samarkand) | The wire formats Ostraka, Shikari and Rowanholt share: licences, signed webhooks, STIX 2.1, TAXII 2.1, MISP and ATT&CK Navigator layers. On [PyPI](https://pypi.org/project/samarkand/) |
+| [InPost](https://github.com/cmdaltr/inpost) | Notion, Obsidian, OneNote and Evernote to LinkedIn, with an AI rewrite step |
+| [elis](https://github.com/cmdaltr/elis) | Elastic log ingestion for air-gapped networks, where Elastic agents can't be deployed |
+| [toolbox](https://github.com/cmdaltr/toolbox) | The small DFIR, pentest and threat-intel tools I wrote from 2020 to 2025, one folder each, with their history |
+
+### 🧩 MITRE ATT&CK contributions
+- [T1036.008 Masquerading: Masquerade File Type](https://attack.mitre.org/techniques/T1036/008/) (Stealth)
+- [T1698 Indirect Prompt Injection](https://attack.mitre.org/techniques/T1698/) (Execution)
+- [T1700 AI-Enabled Exfiltration](https://attack.mitre.org/techniques/T1700/) (Exfiltration)
+
 ### 📄 Publications
-- MITRE ATT&CK Framework [T1036.008 - Masquerading: Masquerade File Type](https://attack.mitre.org/techniques/T1036/008/)
-- elrond Presentation [WWHF23 23 Tool Shed Demo: Elrond](https://m.youtube.com/watch?v=vjSHPhDPlks)
-- Splunk app [elrond](https://splunkbase.splunk.com/app/6606/)
-- LOOBins [textutil](https://github.com/infosecB/LOOBins/pull/96)
+- Presentation: [WWHF23 Tool Shed Demo: Elrond](https://m.youtube.com/watch?v=vjSHPhDPlks) (Elrond is now Rowanholt's Ledger)
+- Splunk app: [elrond](https://splunkbase.splunk.com/app/6606/)
+- LOOBins: [textutil](https://github.com/infosecB/LOOBins/pull/96)
