@@ -17,20 +17,22 @@
 
 ### 🧩 MITRE ATT&CK contributions
 
-<!-- Own badges rather than shields.io: shields sizes each to its text, these share one width and split -->
+<!-- Own badges rather than shields.io: shields sizes each to its text, these share one width and split.
+     Each floats left; too wide to sit side by side, they stack, and the publications run down their right -->
 <p>
-  <a href="https://attack.mitre.org/techniques/T1036/008/"><img src="assets/attack/t1036-008.svg" alt="T1036.008 Masquerade File Type" width="440"/></a><br/>
-  <a href="https://attack.mitre.org/techniques/T1698/"><img src="assets/attack/t1698.svg" alt="T1698 Indirect Prompt Injection" width="440"/></a><br/>
-  <a href="https://attack.mitre.org/techniques/T1700/"><img src="assets/attack/t1700.svg" alt="T1700 AI-Enabled Exfiltration" width="440"/></a>
+  <a href="https://attack.mitre.org/techniques/T1036/008/"><img src="assets/attack/t1036-008-v2.svg" alt="T1036.008 Masquerade File Type" align="left" width="464"/></a>
+  <a href="https://attack.mitre.org/techniques/T1698/"><img src="assets/attack/t1698-v2.svg" alt="T1698 Indirect Prompt Injection" align="left" width="464"/></a>
+  <a href="https://attack.mitre.org/techniques/T1700/"><img src="assets/attack/t1700-v2.svg" alt="T1700 AI-Enabled Exfiltration" align="left" width="464"/></a>
+  <b>📄 Publications</b><br/>
+  Talk: <a href="https://m.youtube.com/watch?v=vjSHPhDPlks">WWHF23 Tool Shed Demo: Elrond</a><br/>
+  Splunk app: <a href="https://splunkbase.splunk.com/app/6606/">elrond</a><br/>
+  LOOBins: <a href="https://github.com/infosecB/LOOBins/pull/96">textutil</a><br/>
+  <sub>Elrond is now Rowanholt's Ledger; the Splunk app keeps its old name.</sub>
 </p>
+<br clear="left"/>
 
 ### 🛠️ Projects
 
 <p><a href="https://github.com/cmdaltr/rowanholt"><img src="assets/cards/rowanholt.svg" alt="Rowanholt" width="48%"/></a> <a href="https://github.com/cmdaltr/shikari"><img src="assets/cards/shikari.svg" alt="Shikari" width="48%"/></a></p>
 <p><a href="https://github.com/cmdaltr/ostraka"><img src="assets/cards/ostraka.svg" alt="Ostraka" width="48%"/></a> <a href="https://github.com/cmdaltr/samarkand"><img src="assets/cards/samarkand.svg" alt="samarkand" width="48%"/></a></p>
 <p><a href="https://github.com/cmdaltr/inpost"><img src="assets/cards/inpost.svg" alt="InPost" width="48%"/></a> <a href="https://github.com/cmdaltr/toolbox"><img src="assets/cards/toolbox.svg" alt="toolbox" width="48%"/></a></p>
-
-### 📄 Publications
-- Presentation: [WWHF23 Tool Shed Demo: Elrond](https://m.youtube.com/watch?v=vjSHPhDPlks) (Elrond is now Rowanholt's Ledger)
-- Splunk app: [elrond](https://splunkbase.splunk.com/app/6606/) (still Rowanholt's Splunk app, under its original name)
-- LOOBins: [textutil](https://github.com/infosecB/LOOBins/pull/96)
