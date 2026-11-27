@@ -1,8 +1,8 @@
-<img src="assets/banner.svg?v=2" alt="Ben Smith, @cmdaltr: threat detection, DFIR, log analysis and malware analysis" width="100%"/>
+<img src="assets/banner.svg?v=3" alt="Ben Smith, @cmdaltr: threat detection, DFIR, log analysis and malware analysis" width="100%"/>
 
 <p>
   <a href="https://buymeacoffee.com/cmdaltr"><img src="assets/coffee.svg" alt="Buy me a coffee" align="left" width="96" hspace="18"/></a>
-  <img src="assets/whoami.svg?v=2" alt="whoami: threat hunter and DFIR, 10+ years in security operations, CISSP and PNPT, MITRE ATT&amp;CK contributor" align="right" width="308"/>
+  <img src="assets/whoami.svg?v=3" alt="whoami: threat hunter and DFIR, 10+ years in security operations, CISSP and PNPT, MITRE ATT&amp;CK contributor" align="right" width="308"/>
   <a href="https://www.python.org"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="52" hspace="8"/></a>
   <a href="https://learn.microsoft.com/en-us/powershell/"><img src="https://raw.githubusercontent.com/PowerShell/PowerShell/master/assets/ps_black_64.svg" alt="PowerShell" width="52" hspace="8"/></a>
   <a href="https://www.gnu.org/software/bash/"><img src="https://upload.wikimedia.org/wikipedia/commons/4/4b/Bash_Logo_Colored.svg" alt="Bash" width="52" hspace="8"/></a>
