@@ -17,11 +17,11 @@
 
 ### 🧩 MITRE ATT&CK contributions
 
-<!-- Sized by width at twice each badge's own (200, 194, 180): GitHub turns height into max-height -->
+<!-- Own badges rather than shields.io: shields sizes each to its text, these share one width and split -->
 <p>
-  <a href="https://attack.mitre.org/techniques/T1036/008/"><img src="https://img.shields.io/badge/T1036.008-Masquerade_File_Type-0f766e?style=flat-square&labelColor=0f1b2d" alt="T1036.008 Masquerade File Type" width="400"/></a><br/>
-  <a href="https://attack.mitre.org/techniques/T1698/"><img src="https://img.shields.io/badge/T1698-Indirect_Prompt_Injection-b45309?style=flat-square&labelColor=0f1b2d" alt="T1698 Indirect Prompt Injection" width="388"/></a><br/>
-  <a href="https://attack.mitre.org/techniques/T1700/"><img src="https://img.shields.io/badge/T1700-AI--Enabled_Exfiltration-be123c?style=flat-square&labelColor=0f1b2d" alt="T1700 AI-Enabled Exfiltration" width="360"/></a>
+  <a href="https://attack.mitre.org/techniques/T1036/008/"><img src="assets/attack/t1036-008.svg" alt="T1036.008 Masquerade File Type" width="440"/></a><br/>
+  <a href="https://attack.mitre.org/techniques/T1698/"><img src="assets/attack/t1698.svg" alt="T1698 Indirect Prompt Injection" width="440"/></a><br/>
+  <a href="https://attack.mitre.org/techniques/T1700/"><img src="assets/attack/t1700.svg" alt="T1700 AI-Enabled Exfiltration" width="440"/></a>
 </p>
 
 ### 🛠️ Projects
