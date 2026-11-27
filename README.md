@@ -15,7 +15,8 @@
 </p>
 <br clear="left"/>
 
-### 🧩 MITRE ATT&CK contributions and publications
+<!-- The two headings are images too: a markdown heading can't start over the right-hand column -->
+<p><img src="assets/headings/attack.svg" alt="MITRE ATT&amp;CK contributions" width="54%"/><img src="assets/headings/publications.svg" alt="Other publications" width="44%"/></p>
 
 <!-- Inline, not floated: GitHub pads align=left/right images by 20px, which pushed each right-hand one
      a row down. Each row is two images with no whitespace between them, 54% + 44%, so the pair always
