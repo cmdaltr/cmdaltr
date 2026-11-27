@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 336 156" width="336" height="156" role="img" aria-label="whoami: threat hunter and DFIR, 10+ years in security operations, CISSP and PNPT, MITRE ATT&amp;CK contributor to T1036.008, T1698 and T1700">
+  <style>
+    .t { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13px; }
+    .p { fill: #2dd4bf; }
+    .k { fill: #8b9bb0; }
+    .v { fill: #e6edf3; }
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1422"/>
+      <stop offset="1" stop-color="#0f2236"/>
+    </linearGradient>
+  </defs>
+  <rect width="336" height="156" rx="16" fill="url(#bg)"/>
+  <circle cx="22" cy="20" r="4.5" fill="#fb7185"/><circle cx="37" cy="20" r="4.5" fill="#f59e0b"/><circle cx="52" cy="20" r="4.5" fill="#2dd4bf"/>
+  <text class="t" x="22" y="52"><tspan class="p">$ </tspan><tspan class="v">whoami</tspan></text>
+  <!-- Keys at x=22, values at x=98: a column of their own, whatever monospace font renders them -->
+  <g class="t">
+    <text x="22" y="78"><tspan class="k">role</tspan><tspan class="v" x="98">Threat hunter, DFIR</tspan></text>
+    <text x="22" y="98"><tspan class="k">years</tspan><tspan class="v" x="98">10+ in security operations</tspan></text>
+    <text x="22" y="118"><tspan class="k">certs</tspan><tspan class="v" x="98">CISSP · PNPT</tspan></text>
+    <text x="22" y="138"><tspan class="k">att&amp;ck</tspan><tspan class="v" x="98">T1036.008 · T1698 · T1700</tspan></text>
+  </g>
+</svg>

@@ -1,17 +1,17 @@
-<img src="assets/banner-v4.svg" alt="Ben Smith, @cmdaltr: threat detection, DFIR, log analysis and malware analysis" width="100%"/>
+<img src="assets/banner-v5.svg" alt="Ben Smith, @cmdaltr: threat detection, DFIR, log analysis and malware analysis" width="100%"/>
 
 <p>
   <a href="https://buymeacoffee.com/cmdaltr"><img src="assets/coffee.svg" alt="Buy me a coffee" align="left" width="96" hspace="18"/></a>
-  <img src="assets/whoami.svg?v=3" alt="whoami: threat hunter and DFIR, 10+ years in security operations, CISSP and PNPT, MITRE ATT&amp;CK contributor" align="right" width="308"/>
-  <a href="https://www.python.org"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="52" hspace="8"/></a>
-  <a href="https://learn.microsoft.com/en-us/powershell/"><img src="https://raw.githubusercontent.com/PowerShell/PowerShell/master/assets/ps_black_64.svg" alt="PowerShell" width="52" hspace="8"/></a>
-  <a href="https://www.gnu.org/software/bash/"><img src="https://upload.wikimedia.org/wikipedia/commons/4/4b/Bash_Logo_Colored.svg" alt="Bash" width="52" hspace="8"/></a>
-  <a href="https://en.wikipedia.org/wiki/Regular_expression"><img src="https://upload.wikimedia.org/wikipedia/commons/6/63/OOjs_UI_icon_regular-expression-progressive.svg" alt="Regular expressions" width="52" hspace="8"/></a>
+  <img src="assets/whoami-v2.svg" alt="whoami: threat hunter and DFIR, 10+ years in security operations, CISSP and PNPT, MITRE ATT&amp;CK contributor" align="right" width="336"/>
+  <a href="https://www.python.org"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="52" hspace="6"/></a>
+  <a href="https://learn.microsoft.com/en-us/powershell/"><img src="https://raw.githubusercontent.com/PowerShell/PowerShell/master/assets/ps_black_64.svg" alt="PowerShell" width="52" hspace="6"/></a>
+  <a href="https://www.gnu.org/software/bash/"><img src="https://upload.wikimedia.org/wikipedia/commons/4/4b/Bash_Logo_Colored.svg" alt="Bash" width="52" hspace="6"/></a>
+  <a href="https://en.wikipedia.org/wiki/Regular_expression"><img src="https://upload.wikimedia.org/wikipedia/commons/6/63/OOjs_UI_icon_regular-expression-progressive.svg" alt="Regular expressions" width="52" hspace="6"/></a>
   <br/><br/>
-  <a href="https://www.splunk.com"><img src="https://www.datocms-assets.com/55802/1715688864-splunklogo.png?auto=format" alt="Splunk" width="52" hspace="8"/></a>
-  <a href="https://github.com/microsoft/Kusto-Query-Language"><img src="http://code.benco.io/icon-collection/azure-icons/Azure-Sentinel.svg" alt="Microsoft Sentinel and KQL" width="52" hspace="8"/></a>
-  <a href="https://cloud.google.com/security/products/security-operations"><img src="https://www.gstatic.com/bricks/image/9DbAxw2axlWyjJz1Yb7z9qnzBtvKZd34GXlFLjFUyZpNJVV9MoaLJJJsJPsoWT3BBq_uQis1xQvY.png" alt="Google SecOps" width="52" hspace="8"/></a>
-  <a href="https://www.elastic.co"><img src="https://www.vectorlogo.zone/logos/elastic/elastic-icon.svg" alt="Elastic" width="52" hspace="8"/></a>
+  <a href="https://www.splunk.com"><img src="https://www.datocms-assets.com/55802/1715688864-splunklogo.png?auto=format" alt="Splunk" width="52" hspace="6"/></a>
+  <a href="https://github.com/microsoft/Kusto-Query-Language"><img src="http://code.benco.io/icon-collection/azure-icons/Azure-Sentinel.svg" alt="Microsoft Sentinel and KQL" width="52" hspace="6"/></a>
+  <a href="https://cloud.google.com/security/products/security-operations"><img src="https://www.gstatic.com/bricks/image/9DbAxw2axlWyjJz1Yb7z9qnzBtvKZd34GXlFLjFUyZpNJVV9MoaLJJJsJPsoWT3BBq_uQis1xQvY.png" alt="Google SecOps" width="52" hspace="6"/></a>
+  <a href="https://www.elastic.co"><img src="https://www.vectorlogo.zone/logos/elastic/elastic-icon.svg" alt="Elastic" width="52" hspace="6"/></a>
 </p>
 <br clear="left"/>
 
