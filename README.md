@@ -17,18 +17,14 @@
 
 ### 🧩 MITRE ATT&CK contributions and publications
 
-<!-- All images, no text: text beside floats laid out differently on GitHub than anywhere else.
-     Badges float left at 54%, publications right at 44%; interleaved so each pair shares a row
-     (a float can't sit higher than one before it). Heights match: 464x48 at 54% = 378x48 at 44%. -->
+<!-- Inline, not floated: GitHub pads align=left/right images by 20px, which pushed each right-hand one
+     a row down. Each row is two images with no whitespace between them, 54% + 44%, so the pair always
+     fits; heights match (464x48 at 54% = 378x48 at 44%), the gaps are built into the SVGs. -->
 <p>
-  <a href="https://attack.mitre.org/techniques/T1036/008/"><img src="assets/attack/t1036-008-v2.svg" alt="T1036.008 Masquerade File Type" align="left" width="54%"/></a>
-  <a href="https://m.youtube.com/watch?v=vjSHPhDPlks"><img src="assets/pubs/talk.svg" alt="Talk: WWHF23 Tool Shed Demo, Elrond (now Rowanholt's Ledger)" align="right" width="44%"/></a>
-  <a href="https://attack.mitre.org/techniques/T1698/"><img src="assets/attack/t1698-v2.svg" alt="T1698 Indirect Prompt Injection" align="left" width="54%"/></a>
-  <a href="https://splunkbase.splunk.com/app/6606/"><img src="assets/pubs/splunk.svg" alt="Splunk app: elrond, Rowanholt's Splunk app under its original name" align="right" width="44%"/></a>
-  <a href="https://attack.mitre.org/techniques/T1700/"><img src="assets/attack/t1700-v2.svg" alt="T1700 AI-Enabled Exfiltration" align="left" width="54%"/></a>
-  <a href="https://github.com/infosecB/LOOBins/pull/96"><img src="assets/pubs/loobins.svg" alt="LOOBins: textutil" align="right" width="44%"/></a>
+<a href="https://attack.mitre.org/techniques/T1036/008/"><img src="assets/attack/t1036-008-v2.svg" alt="T1036.008 Masquerade File Type" width="54%"/></a><a href="https://m.youtube.com/watch?v=vjSHPhDPlks"><img src="assets/pubs/talk.svg" alt="Talk: WWHF23 Tool Shed Demo, Elrond (now Rowanholt's Ledger)" width="44%"/></a><br/>
+<a href="https://attack.mitre.org/techniques/T1698/"><img src="assets/attack/t1698-v2.svg" alt="T1698 Indirect Prompt Injection" width="54%"/></a><a href="https://splunkbase.splunk.com/app/6606/"><img src="assets/pubs/splunk.svg" alt="Splunk app: elrond, Rowanholt's Splunk app under its original name" width="44%"/></a><br/>
+<a href="https://attack.mitre.org/techniques/T1700/"><img src="assets/attack/t1700-v2.svg" alt="T1700 AI-Enabled Exfiltration" width="54%"/></a><a href="https://github.com/infosecB/LOOBins/pull/96"><img src="assets/pubs/loobins.svg" alt="LOOBins: textutil" width="44%"/></a>
 </p>
-<br clear="all"/>
 
 ### 🛠️ Projects
 
