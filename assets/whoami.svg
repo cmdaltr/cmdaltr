@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 140" width="320" height="140" role="img" aria-label="whoami: PNPT, MITRE ATT&amp;CK contributor, blog Adventures of Benny and Claude, @cmdaltr on YouTube and LinkedIn">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 140" width="320" height="140" role="img" aria-label="whoami: threat hunter and DFIR, 10+ years in security operations, CISSP and PNPT, MITRE ATT&amp;CK contributor to T1036.008, T1698 and T1700">
   <style>
     .t { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12.5px; }
     .p { fill: #2dd4bf; }
@@ -16,9 +16,12 @@
   </defs>
   <rect width="320" height="140" rx="16" fill="url(#bg)"/>
   <circle cx="20" cy="18" r="4" fill="#fb7185"/><circle cx="34" cy="18" r="4" fill="#f59e0b"/><circle cx="48" cy="18" r="4" fill="#2dd4bf"/>
-  <text class="t" x="20" y="48"><tspan class="p">$ </tspan><tspan class="v">whoami</tspan></text>
-  <text class="t" x="20" y="72"><tspan class="k">cert  </tspan><tspan class="v">PNPT</tspan></text>
-  <text class="t" x="20" y="92"><tspan class="k">att&amp;ck </tspan><tspan class="v">3 techniques contributed</tspan></text>
-  <text class="t" x="20" y="112"><tspan class="k">blog  </tspan><tspan class="v">Adventures of Benny &amp; Claude</tspan></text>
-  <text class="t" x="20" y="132"><tspan class="p">$ </tspan><tspan class="cursor">▍</tspan></text>
+  <text class="t" x="20" y="46"><tspan class="p">$ </tspan><tspan class="v">whoami</tspan></text>
+  <!-- Keys at x=20, values at x=92: a column of their own, whatever monospace font renders them -->
+  <g class="t">
+    <text x="20" y="68"><tspan class="k">role</tspan><tspan class="v" x="92">Threat hunter, DFIR</tspan></text>
+    <text x="20" y="86"><tspan class="k">years</tspan><tspan class="v" x="92">10+ in security operations</tspan></text>
+    <text x="20" y="104"><tspan class="k">certs</tspan><tspan class="v" x="92">CISSP · PNPT</tspan></text>
+    <text x="20" y="122"><tspan class="k">att&amp;ck</tspan><tspan class="v" x="92">T1036.008 · T1698 · T1700</tspan></text>
+  </g>
 </svg>
