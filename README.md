@@ -2,7 +2,7 @@
 
 <p>
   <a href="https://buymeacoffee.com/cmdaltr"><img src="assets/coffee.svg" alt="Buy me a coffee" align="left" width="96" hspace="18"/></a>
-  <img src="assets/whoami-v3.svg" alt="whoami: threat hunter and DFIR, 10+ years in security operations, CISSP and PNPT, MITRE ATT&amp;CK contributor" align="right" width="336"/>
+  <img src="assets/whoami-v4.svg" alt="whoami: threat hunter and DFIR, 10+ years in security operations, CISSP and PNPT, MITRE ATT&amp;CK contributor" align="right" width="370"/>
   <a href="https://www.python.org"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="52" hspace="6"/></a>
   <a href="https://learn.microsoft.com/en-us/powershell/"><img src="https://raw.githubusercontent.com/PowerShell/PowerShell/master/assets/ps_black_64.svg" alt="PowerShell" width="52" hspace="6"/></a>
   <a href="https://www.gnu.org/software/bash/"><img src="https://upload.wikimedia.org/wikipedia/commons/4/4b/Bash_Logo_Colored.svg" alt="Bash" width="52" hspace="6"/></a>
@@ -17,9 +17,12 @@
 
 ### 🧩 MITRE ATT&CK contributions
 
-<a href="https://attack.mitre.org/techniques/T1036/008/"><img src="https://img.shields.io/badge/T1036.008-Masquerade_File_Type-0f766e?style=flat-square&labelColor=0f1b2d" alt="T1036.008 Masquerade File Type"/></a>
-<a href="https://attack.mitre.org/techniques/T1698/"><img src="https://img.shields.io/badge/T1698-Indirect_Prompt_Injection-b45309?style=flat-square&labelColor=0f1b2d" alt="T1698 Indirect Prompt Injection"/></a>
-<a href="https://attack.mitre.org/techniques/T1700/"><img src="https://img.shields.io/badge/T1700-AI--Enabled_Exfiltration-be123c?style=flat-square&labelColor=0f1b2d" alt="T1700 AI-Enabled Exfiltration"/></a>
+<!-- Sized by width at twice each badge's own (200, 194, 180): GitHub turns height into max-height -->
+<p>
+  <a href="https://attack.mitre.org/techniques/T1036/008/"><img src="https://img.shields.io/badge/T1036.008-Masquerade_File_Type-0f766e?style=flat-square&labelColor=0f1b2d" alt="T1036.008 Masquerade File Type" width="400"/></a><br/>
+  <a href="https://attack.mitre.org/techniques/T1698/"><img src="https://img.shields.io/badge/T1698-Indirect_Prompt_Injection-b45309?style=flat-square&labelColor=0f1b2d" alt="T1698 Indirect Prompt Injection" width="388"/></a><br/>
+  <a href="https://attack.mitre.org/techniques/T1700/"><img src="https://img.shields.io/badge/T1700-AI--Enabled_Exfiltration-be123c?style=flat-square&labelColor=0f1b2d" alt="T1700 AI-Enabled Exfiltration" width="360"/></a>
+</p>
 
 ### 🛠️ Projects
 
