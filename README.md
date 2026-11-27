@@ -27,7 +27,7 @@
 <a href="https://attack.mitre.org/techniques/T1700/"><img src="assets/attack/t1700-v2.svg" alt="T1700 AI-Enabled Exfiltration" width="54%"/></a><a href="https://github.com/infosecB/LOOBins/pull/96"><img src="assets/pubs/loobins.svg" alt="LOOBins: textutil" width="44%"/></a>
 </p>
 
-### 🛠️ Projects
+<p><img src="assets/headings/projects-v2.svg" alt="Projects" width="54%"/></p>
 
 <p><a href="https://github.com/cmdaltr/rowanholt"><img src="assets/cards/rowanholt.svg" alt="Rowanholt" width="48%"/></a> <a href="https://github.com/cmdaltr/shikari"><img src="assets/cards/shikari.svg" alt="Shikari" width="48%"/></a></p>
 <p><a href="https://github.com/cmdaltr/ostraka"><img src="assets/cards/ostraka.svg" alt="Ostraka" width="48%"/></a> <a href="https://github.com/cmdaltr/samarkand"><img src="assets/cards/samarkand.svg" alt="samarkand" width="48%"/></a></p>
