@@ -1,4 +1,4 @@
-<img src="assets/banner.svg?v=3" alt="Ben Smith, @cmdaltr: threat detection, DFIR, log analysis and malware analysis" width="100%"/>
+<img src="assets/banner-v4.svg" alt="Ben Smith, @cmdaltr: threat detection, DFIR, log analysis and malware analysis" width="100%"/>
 
 <p>
   <a href="https://buymeacoffee.com/cmdaltr"><img src="assets/coffee.svg" alt="Buy me a coffee" align="left" width="96" hspace="18"/></a>
@@ -15,17 +15,17 @@
 </p>
 <br clear="left"/>
 
+### 🧩 MITRE ATT&CK contributions
+
+<a href="https://attack.mitre.org/techniques/T1036/008/"><img src="https://img.shields.io/badge/T1036.008-Masquerade_File_Type-0f766e?style=flat-square&labelColor=0f1b2d" alt="T1036.008 Masquerade File Type"/></a>
+<a href="https://attack.mitre.org/techniques/T1698/"><img src="https://img.shields.io/badge/T1698-Indirect_Prompt_Injection-b45309?style=flat-square&labelColor=0f1b2d" alt="T1698 Indirect Prompt Injection"/></a>
+<a href="https://attack.mitre.org/techniques/T1700/"><img src="https://img.shields.io/badge/T1700-AI--Enabled_Exfiltration-be123c?style=flat-square&labelColor=0f1b2d" alt="T1700 AI-Enabled Exfiltration"/></a>
+
 ### 🛠️ Projects
 
 <p><a href="https://github.com/cmdaltr/rowanholt"><img src="assets/cards/rowanholt.svg" alt="Rowanholt" width="48%"/></a> <a href="https://github.com/cmdaltr/shikari"><img src="assets/cards/shikari.svg" alt="Shikari" width="48%"/></a></p>
 <p><a href="https://github.com/cmdaltr/ostraka"><img src="assets/cards/ostraka.svg" alt="Ostraka" width="48%"/></a> <a href="https://github.com/cmdaltr/samarkand"><img src="assets/cards/samarkand.svg" alt="samarkand" width="48%"/></a></p>
 <p><a href="https://github.com/cmdaltr/inpost"><img src="assets/cards/inpost.svg" alt="InPost" width="48%"/></a> <a href="https://github.com/cmdaltr/toolbox"><img src="assets/cards/toolbox.svg" alt="toolbox" width="48%"/></a></p>
-
-### 🧩 MITRE ATT&CK contributions
-
-<a href="https://attack.mitre.org/techniques/T1036/008/"><img src="https://img.shields.io/badge/T1036.008-Masquerade_File_Type-2dd4bf?style=flat-square&labelColor=0f1b2d" alt="T1036.008 Masquerade File Type"/></a>
-<a href="https://attack.mitre.org/techniques/T1698/"><img src="https://img.shields.io/badge/T1698-Indirect_Prompt_Injection-f59e0b?style=flat-square&labelColor=0f1b2d" alt="T1698 Indirect Prompt Injection"/></a>
-<a href="https://attack.mitre.org/techniques/T1700/"><img src="https://img.shields.io/badge/T1700-AI--Enabled_Exfiltration-fb7185?style=flat-square&labelColor=0f1b2d" alt="T1700 AI-Enabled Exfiltration"/></a>
 
 ### 📄 Publications
 - Presentation: [WWHF23 Tool Shed Demo: Elrond](https://m.youtube.com/watch?v=vjSHPhDPlks) (Elrond is now Rowanholt's Ledger)
