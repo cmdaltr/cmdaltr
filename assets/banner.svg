@@ -5,7 +5,7 @@
     .handle { font-size: 38px; font-weight: 700; fill: #2dd4bf; }
     .chip rect { fill: #13283f; stroke: #1f3d5c; stroke-width: 1; }
     .chip text { font-size: 13.5px; fill: #c9d4e0; text-anchor: middle; }
-    .prompt { font-size: 17px; fill: #2dd4bf; }
+    .prompt { font-size: 17.85px; fill: #2dd4bf; }
     .cell { fill: #16304d; }
     .hot { fill: #2dd4bf; opacity: .12; animation: glow 9s ease-in-out infinite; }
     .amber { fill: #f59e0b; }
@@ -44,15 +44,15 @@
     <rect class="amber" x="80" y="56" width="34" height="22" rx="4"/>
   </g>
 
-  <text class="t" x="44" y="80"><tspan class="name">Ben Smith</tspan><tspan class="handle" dx="14">@cmdaltr</tspan></text>
+  <text class="t" x="44" y="78"><tspan class="name">Ben Smith</tspan><tspan class="handle" dx="14">@cmdaltr</tspan></text>
 
-  <!-- What I do, as chips: widths are generous and the text centred, so any monospace font fits -->
-  <g class="t chip" transform="translate(44 100)">
+  <!-- What I do, as chips along the bottom: widths are generous and the text centred, so any monospace font fits -->
+  <g class="t chip" transform="translate(44 144)">
     <rect x="0" width="168" height="28" rx="14"/><circle cx="16" cy="14" r="4.5" fill="#2dd4bf"/><text x="98" y="19">Threat detection</text>
     <rect x="178" width="72" height="28" rx="14"/><circle cx="194" cy="14" r="4.5" fill="#f59e0b"/><text x="220" y="19">DFIR</text>
     <rect x="260" width="140" height="28" rx="14"/><circle cx="276" cy="14" r="4.5" fill="#60a5fa"/><text x="342" y="19">Log analysis</text>
     <rect x="410" width="168" height="28" rx="14"/><circle cx="426" cy="14" r="4.5" fill="#fb7185"/><text x="506" y="19">Malware analysis</text>
   </g>
   <!-- The cursor is part of the line, so it sits after the text whatever monospace font renders it -->
-  <text class="t prompt" x="44" y="162">$ hunt --from attack --to detections<tspan class="cursor"> ▍</tspan></text>
+  <text class="t prompt" x="44" y="116">$ hunt --from attack --to detections<tspan class="cursor"> ▍</tspan></text>
 </svg>
