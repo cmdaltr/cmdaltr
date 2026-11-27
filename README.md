@@ -15,21 +15,20 @@
 </p>
 <br clear="left"/>
 
-### 🧩 MITRE ATT&CK contributions
+### 🧩 MITRE ATT&CK contributions and publications
 
-<!-- Own badges rather than shields.io: shields sizes each to its text, these share one width and split.
-     Each floats left; too wide to sit side by side, they stack, and the publications run down their right -->
+<!-- All images, no text: text beside floats laid out differently on GitHub than anywhere else.
+     Badges float left at 54%, publications right at 44%; interleaved so each pair shares a row
+     (a float can't sit higher than one before it). Heights match: 464x48 at 54% = 378x48 at 44%. -->
 <p>
-  <a href="https://attack.mitre.org/techniques/T1036/008/"><img src="assets/attack/t1036-008-v2.svg" alt="T1036.008 Masquerade File Type" align="left" width="464"/></a>
-  <a href="https://attack.mitre.org/techniques/T1698/"><img src="assets/attack/t1698-v2.svg" alt="T1698 Indirect Prompt Injection" align="left" width="464"/></a>
-  <a href="https://attack.mitre.org/techniques/T1700/"><img src="assets/attack/t1700-v2.svg" alt="T1700 AI-Enabled Exfiltration" align="left" width="464"/></a>
-  <b>📄 Publications</b><br/>
-  Talk: <a href="https://m.youtube.com/watch?v=vjSHPhDPlks">WWHF23 Tool Shed Demo: Elrond</a><br/>
-  Splunk app: <a href="https://splunkbase.splunk.com/app/6606/">elrond</a><br/>
-  LOOBins: <a href="https://github.com/infosecB/LOOBins/pull/96">textutil</a><br/>
-  <sub>Elrond is now Rowanholt's Ledger; the Splunk app keeps its old name.</sub>
+  <a href="https://attack.mitre.org/techniques/T1036/008/"><img src="assets/attack/t1036-008-v2.svg" alt="T1036.008 Masquerade File Type" align="left" width="54%"/></a>
+  <a href="https://m.youtube.com/watch?v=vjSHPhDPlks"><img src="assets/pubs/talk.svg" alt="Talk: WWHF23 Tool Shed Demo, Elrond (now Rowanholt's Ledger)" align="right" width="44%"/></a>
+  <a href="https://attack.mitre.org/techniques/T1698/"><img src="assets/attack/t1698-v2.svg" alt="T1698 Indirect Prompt Injection" align="left" width="54%"/></a>
+  <a href="https://splunkbase.splunk.com/app/6606/"><img src="assets/pubs/splunk.svg" alt="Splunk app: elrond, Rowanholt's Splunk app under its original name" align="right" width="44%"/></a>
+  <a href="https://attack.mitre.org/techniques/T1700/"><img src="assets/attack/t1700-v2.svg" alt="T1700 AI-Enabled Exfiltration" align="left" width="54%"/></a>
+  <a href="https://github.com/infosecB/LOOBins/pull/96"><img src="assets/pubs/loobins.svg" alt="LOOBins: textutil" align="right" width="44%"/></a>
 </p>
-<br clear="left"/>
+<br clear="all"/>
 
 ### 🛠️ Projects
 
