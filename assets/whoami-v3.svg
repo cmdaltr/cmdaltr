@@ -13,12 +13,12 @@
   </defs>
   <rect width="336" height="156" rx="16" fill="url(#bg)"/>
   <circle cx="22" cy="20" r="4.5" fill="#fb7185"/><circle cx="37" cy="20" r="4.5" fill="#f59e0b"/><circle cx="52" cy="20" r="4.5" fill="#2dd4bf"/>
-  <text class="t" x="22" y="52"><tspan class="p">$ </tspan><tspan class="v">whoami</tspan></text>
+  <text class="t" x="70" y="24.5"><tspan class="p">$ </tspan><tspan class="v">whoami</tspan></text>
   <!-- Keys at x=22, values at x=98: a column of their own, whatever monospace font renders them -->
   <g class="t">
-    <text x="22" y="78"><tspan class="k">role</tspan><tspan class="v" x="98">Threat hunter, DFIR</tspan></text>
-    <text x="22" y="98"><tspan class="k">years</tspan><tspan class="v" x="98">10+ in security operations</tspan></text>
-    <text x="22" y="118"><tspan class="k">certs</tspan><tspan class="v" x="98">CISSP · PNPT</tspan></text>
-    <text x="22" y="138"><tspan class="k">att&amp;ck</tspan><tspan class="v" x="98">T1036.008 · T1698 · T1700</tspan></text>
+    <text x="22" y="62"><tspan class="k">role</tspan><tspan class="v" x="98">Threat hunter, DFIR</tspan></text>
+    <text x="22" y="86"><tspan class="k">years</tspan><tspan class="v" x="98">10+ in security operations</tspan></text>
+    <text x="22" y="110"><tspan class="k">certs</tspan><tspan class="v" x="98">CISSP · PNPT</tspan></text>
+    <text x="22" y="134"><tspan class="k">att&amp;ck</tspan><tspan class="v" x="98">T1036.008 · T1698 · T1700</tspan></text>
   </g>
 </svg>
