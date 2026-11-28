@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 176" width="900" height="176" role="img" aria-label="whoami: threat hunter and DFIR, 10+ years in security operations, CISSP and PNPT, MITRE ATT&amp;CK contributor to T1036.008, T1698 and T1700">
+  <style>
+    .t { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 20px; }
+    .h { font-size: 22px; }
+    .p { fill: #2dd4bf; }
+    .k { fill: #8b9bb0; }
+    .v { fill: #e6edf3; }
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1422"/>
+      <stop offset="1" stop-color="#0f2236"/>
+    </linearGradient>
+  </defs>
+  <!-- Same width and corners as the banner: both go in at 100%, so they scale together on a phone -->
+  <rect width="900" height="176" rx="18" fill="url(#bg)"/>
+  <circle cx="50" cy="40" r="6.5" fill="#fb7185"/><circle cx="72" cy="40" r="6.5" fill="#f59e0b"/><circle cx="94" cy="40" r="6.5" fill="#2dd4bf"/>
+  <text class="t h" x="120" y="47.5"><tspan class="p">$ </tspan><tspan class="v">whoami</tspan></text>
+  <!-- Two columns of key/value; each value starts at a fixed x, whatever monospace font renders it -->
+  <g class="t">
+    <text x="44" y="106"><tspan class="k">role</tspan><tspan class="v" x="128">Threat hunter, DFIR</tspan></text>
+    <text x="44" y="146"><tspan class="k">years</tspan><tspan class="v" x="128">10+ in security operations</tspan></text>
+    <text x="476" y="106"><tspan class="k">certs</tspan><tspan class="v" x="560">CISSP · PNPT</tspan></text>
+    <text x="476" y="146"><tspan class="k">att&amp;ck</tspan><tspan class="v" x="560">T1036.008 · T1698 · T1700</tspan></text>
+  </g>
+</svg>

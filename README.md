@@ -1,19 +1,21 @@
 <img src="assets/banner-v5.svg" alt="Ben Smith, @cmdaltr: threat detection, DFIR, log analysis and malware analysis" width="100%"/>
 
+<!-- No floats up here: the GitHub app and mobile web can't fit a 370px card beside anything, so the
+     whoami card was dropped under the coffee and drawn over it. The card is banner-width now and scales
+     with it; the icons are one inline row (8 x 40px = 320px, fits a phone), the coffee wraps after it. -->
+<img src="assets/whoami-v5.svg" alt="whoami: threat hunter and DFIR, 10+ years in security operations, CISSP and PNPT, MITRE ATT&amp;CK contributor" width="100%"/>
+
 <p>
-  <a href="https://buymeacoffee.com/cmdaltr"><img src="assets/coffee.svg" alt="Buy me a coffee" align="left" width="96" hspace="18"/></a>
-  <img src="assets/whoami-v4.svg" alt="whoami: threat hunter and DFIR, 10+ years in security operations, CISSP and PNPT, MITRE ATT&amp;CK contributor" align="right" width="370"/>
-  <a href="https://www.python.org"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="52" hspace="6"/></a>
-  <a href="https://learn.microsoft.com/en-us/powershell/"><img src="https://raw.githubusercontent.com/PowerShell/PowerShell/master/assets/ps_black_64.svg" alt="PowerShell" width="52" hspace="6"/></a>
-  <a href="https://www.gnu.org/software/bash/"><img src="https://upload.wikimedia.org/wikipedia/commons/4/4b/Bash_Logo_Colored.svg" alt="Bash" width="52" hspace="6"/></a>
-  <a href="https://en.wikipedia.org/wiki/Regular_expression"><img src="https://upload.wikimedia.org/wikipedia/commons/6/63/OOjs_UI_icon_regular-expression-progressive.svg" alt="Regular expressions" width="52" hspace="6"/></a>
-  <br/><br/>
-  <a href="https://www.splunk.com"><img src="https://www.datocms-assets.com/55802/1715688864-splunklogo.png?auto=format" alt="Splunk" width="52" hspace="6"/></a>
-  <a href="https://github.com/microsoft/Kusto-Query-Language"><img src="http://code.benco.io/icon-collection/azure-icons/Azure-Sentinel.svg" alt="Microsoft Sentinel and KQL" width="52" hspace="6"/></a>
-  <a href="https://cloud.google.com/security/products/security-operations"><img src="https://www.gstatic.com/bricks/image/9DbAxw2axlWyjJz1Yb7z9qnzBtvKZd34GXlFLjFUyZpNJVV9MoaLJJJsJPsoWT3BBq_uQis1xQvY.png" alt="Google SecOps" width="52" hspace="6"/></a>
-  <a href="https://www.elastic.co"><img src="https://www.vectorlogo.zone/logos/elastic/elastic-icon.svg" alt="Elastic" width="52" hspace="6"/></a>
+  <a href="https://www.python.org"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="34" hspace="3"/></a>
+  <a href="https://learn.microsoft.com/en-us/powershell/"><img src="https://raw.githubusercontent.com/PowerShell/PowerShell/master/assets/ps_black_64.svg" alt="PowerShell" width="34" hspace="3"/></a>
+  <a href="https://www.gnu.org/software/bash/"><img src="https://upload.wikimedia.org/wikipedia/commons/4/4b/Bash_Logo_Colored.svg" alt="Bash" width="34" hspace="3"/></a>
+  <a href="https://en.wikipedia.org/wiki/Regular_expression"><img src="https://upload.wikimedia.org/wikipedia/commons/6/63/OOjs_UI_icon_regular-expression-progressive.svg" alt="Regular expressions" width="34" hspace="3"/></a>
+  <a href="https://www.splunk.com"><img src="https://www.datocms-assets.com/55802/1715688864-splunklogo.png?auto=format" alt="Splunk" width="34" hspace="3"/></a>
+  <a href="https://github.com/microsoft/Kusto-Query-Language"><img src="http://code.benco.io/icon-collection/azure-icons/Azure-Sentinel.svg" alt="Microsoft Sentinel and KQL" width="34" hspace="3"/></a>
+  <a href="https://cloud.google.com/security/products/security-operations"><img src="https://www.gstatic.com/bricks/image/9DbAxw2axlWyjJz1Yb7z9qnzBtvKZd34GXlFLjFUyZpNJVV9MoaLJJJsJPsoWT3BBq_uQis1xQvY.png" alt="Google SecOps" width="34" hspace="3"/></a>
+  <a href="https://www.elastic.co"><img src="https://www.vectorlogo.zone/logos/elastic/elastic-icon.svg" alt="Elastic" width="34" hspace="3"/></a>
+  <a href="https://buymeacoffee.com/cmdaltr"><img src="assets/coffee-wide.svg" alt="Buy me a coffee" height="34" hspace="12"/></a>
 </p>
-<br clear="left"/>
 
 <!-- The two headings are images too: a markdown heading can't start over the right-hand column -->
 <p><img src="assets/headings/attack-v2.svg" alt="MITRE ATT&amp;CK contributions" width="54%"/><img src="assets/headings/publications-v2.svg" alt="Other publications" width="44%"/></p>
