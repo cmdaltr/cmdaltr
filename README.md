@@ -1,13 +1,12 @@
-<img src="assets/banner-v5.svg" alt="Ben Smith, @cmdaltr: threat detection, DFIR, log analysis and malware analysis" width="100%"/>
+<img src="assets/banner-v6.svg" alt="Ben Smith, @cmdaltr: CISSP and PNPT, 10+ years in security operations; threat detection, DFIR, log analysis and malware analysis" width="100%"/>
 
-<!-- No floats up here: the GitHub app and mobile web can't fit a 370px card beside anything, so the
-     whoami card was dropped under the coffee and drawn over it. The card is banner-width now and scales
-     with it. The icons and the coffee are one row that fills the width at any size: everything is a
-     percentage of the README's width (8 icons x 7.5% + 8 gaps x 1.25% + coffee 28% = 98%: under 100, so
-     rounding can't wrap it), the gaps are a
-     transparent assets/gap.svg, since px spacing can't scale, and the comments swallow the newlines,
-     which GitHub would otherwise draw as spaces and wrap the row on a phone. -->
-<img src="assets/whoami-v5.svg" alt="whoami: threat hunter and DFIR, 10+ years in security operations, CISSP and PNPT, MITRE ATT&amp;CK contributor" width="100%"/>
+<!-- No floats up here: the GitHub app and mobile web can't fit a card beside anything. The whoami card
+     is gone: its certs and years are in the banner, and its role and ATT&CK lines repeated the chips and
+     the contributions below. The icons and the coffee are one row that fills the width at any size:
+     everything is a percentage of the README's width (8 icons x 7.5% + 8 gaps x 1.25% + coffee 28% = 98%:
+     under 100, so rounding can't wrap it), the gaps are a transparent assets/gap.svg, since px spacing
+     can't scale, and the comments swallow the newlines, which GitHub would otherwise draw as spaces and
+     wrap the row on a phone. -->
 
 <p><!--
 --><a href="https://www.python.org"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="7.5%"/></a><img src="assets/gap.svg" alt="" width="1.25%"/><!--
