@@ -1,4 +1,4 @@
-<img src="assets/banner-v6.svg" alt="Ben Smith, @cmdaltr: CISSP and PNPT, 10+ years in security operations; threat detection, DFIR, log analysis and malware analysis" width="100%"/>
+<img src="assets/banner-v7.svg" alt="Ben Smith, @cmdaltr: CISSP and PNPT, 15 years in security operations; threat detection, DFIR, log analysis and malware analysis" width="100%"/>
 
 <!-- No floats up here: the GitHub app and mobile web can't fit a card beside anything. The whoami card
      is gone: its certs and years are in the banner, and its role and ATT&CK lines repeated the chips and

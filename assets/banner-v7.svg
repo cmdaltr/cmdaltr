@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 286" width="900" height="286" role="img" aria-label="Ben Smith, @cmdaltr: CISSP and PNPT, 10+ years in security operations; threat detection, DFIR, log analysis and malware analysis">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 286" width="900" height="286" role="img" aria-label="Ben Smith, @cmdaltr: CISSP and PNPT, 15 years in security operations; threat detection, DFIR, log analysis and malware analysis">
   <style>
     .t { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
     .name { font-size: 43.9px; font-weight: 700; fill: #e6edf3; }
@@ -70,5 +70,5 @@
 
   <!-- What was the whoami card's left-hand half: certs and years, keys grey and values white -->
   <text class="t fact" x="44" y="178"><tspan class="k">certs</tspan><tspan class="v" x="128">CISSP · PNPT</tspan></text>
-  <text class="t fact" x="44" y="210"><tspan class="k">years</tspan><tspan class="v" x="128">10+ in security operations</tspan></text>
+  <text class="t fact" x="44" y="210"><tspan class="k">years</tspan><tspan class="v" x="128">15 in security operations</tspan></text>
 </svg>
